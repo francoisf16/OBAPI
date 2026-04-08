@@ -1,0 +1,1319 @@
+﻿<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="profile" href="http://gmpg.org/xfn/11">
+		<title>Workflow tasks (deprecated) &#8211; Help Open Bee</title>
+<meta name='robots' content='noindex, nofollow'>
+<link rel="alternate" hreflang="en" href="index.htm">
+		<script>
+			window.HTGA4 = {"debug":false,"cookie_notice_enabled":null,"cookie_notice_cookie_key":"htga4_","cookie_notice_duration_type":null,"cookie_notice_duration_value":null,"cookie_notice_overlay_enabled":null,"should_auto_consent":true,"one_year_seconds":31536000};
+		</script>
+		<link rel='dns-prefetch' href='//cdn.jsdelivr.net'>
+<link rel="alternate" type="application/rss+xml" title="Help Open Bee &raquo; Feed" href="../../../../feed/index-1.htm">
+<link rel="alternate" type="application/rss+xml" title="Help Open Bee &raquo; Comments Feed" href="../../../../comments/feed/index-1.htm">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="../../../../wp-json/oembed/1.0/embed-58?url=https%3A%2F%2Fhelp.openbee.com%2Fen%2Fopen-bee-api%2Frest-v3%2Frest-v2%2Fworkflow-tasks%2F">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="../../../../wp-json/oembed/1.0/embed-59?url=https%3A%2F%2Fhelp.openbee.com%2Fen%2Fopen-bee-api%2Frest-v3%2Frest-v2%2Fworkflow-tasks%2F&#038;format=xml">
+<style id='wp-img-auto-sizes-contain-inline-css' type='text/css'>
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='formidable-css' href='../../../../../wp-content/plugins/formidable/css/formidableforms-1.css?ver=12221214' type='text/css' media='all'>
+<link rel='stylesheet' id='dashicons-css' href='../../../../../wp-includes/css/dashicons.min.css?ver=6.9.4' type='text/css' media='all'>
+<link rel='stylesheet' id='admin-bar-css' href='../../../../../wp-includes/css/admin-bar.min.css?ver=6.9.4' type='text/css' media='all'>
+<style id='admin-bar-inline-css' type='text/css'>
+
+		@media screen { html { margin-top: 32px !important; } }
+		@media screen and ( max-width: 782px ) { html { margin-top: 46px !important; } }
+	
+@media print { #wpadminbar { display:none; } }
+/*# sourceURL=admin-bar-inline-css */
+</style>
+<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='../../../../../wp-includes/css/dist/block-library/style.min-1.css?ver=6.9.4' type='text/css' media='all'>
+
+<style id='wp-block-heading-inline-css' type='text/css'>
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://help.openbee.com/wp-includes/blocks/heading/style.min.css */
+</style>
+<style id='wp-block-list-inline-css' type='text/css'>
+ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:1.25em 2.375em}
+/*# sourceURL=https://help.openbee.com/wp-includes/blocks/list/style.min.css */
+</style>
+<style id='wp-block-code-inline-css' type='text/css'>
+.wp-block-code{box-sizing:border-box}.wp-block-code code{
+  /*!rtl:begin:ignore*/direction:ltr;display:block;font-family:inherit;overflow-wrap:break-word;text-align:initial;white-space:pre-wrap
+  /*!rtl:end:ignore*/}
+/*# sourceURL=https://help.openbee.com/wp-includes/blocks/code/style.min.css */
+</style>
+<style id='wp-block-paragraph-inline-css' type='text/css'>
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://help.openbee.com/wp-includes/blocks/paragraph/style.min.css */
+</style>
+<style id='wp-block-quote-inline-css' type='text/css'>
+.wp-block-quote{box-sizing:border-box;overflow-wrap:break-word}.wp-block-quote.is-large:where(:not(.is-style-plain)),.wp-block-quote.is-style-large:where(:not(.is-style-plain)){margin-bottom:1em;padding:0 1em}.wp-block-quote.is-large:where(:not(.is-style-plain)) p,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) p{font-size:1.5em;font-style:italic;line-height:1.6}.wp-block-quote.is-large:where(:not(.is-style-plain)) cite,.wp-block-quote.is-large:where(:not(.is-style-plain)) footer,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) cite,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) footer{font-size:1.125em;text-align:right}.wp-block-quote>cite{display:block}
+/*# sourceURL=https://help.openbee.com/wp-includes/blocks/quote/style.min.css */
+</style>
+<style id='wp-block-table-inline-css' type='text/css'>
+.wp-block-table{overflow-x:auto}.wp-block-table table{border-collapse:collapse;width:100%}.wp-block-table thead{border-bottom:3px solid}.wp-block-table tfoot{border-top:3px solid}.wp-block-table td,.wp-block-table th{border:1px solid;padding:.5em}.wp-block-table .has-fixed-layout{table-layout:fixed;width:100%}.wp-block-table .has-fixed-layout td,.wp-block-table .has-fixed-layout th{word-break:break-word}.wp-block-table.aligncenter,.wp-block-table.alignleft,.wp-block-table.alignright{display:table;width:auto}.wp-block-table.aligncenter td,.wp-block-table.aligncenter th,.wp-block-table.alignleft td,.wp-block-table.alignleft th,.wp-block-table.alignright td,.wp-block-table.alignright th{word-break:break-word}.wp-block-table .has-subtle-light-gray-background-color{background-color:#f3f4f5}.wp-block-table .has-subtle-pale-green-background-color{background-color:#e9fbe5}.wp-block-table .has-subtle-pale-blue-background-color{background-color:#e7f5fe}.wp-block-table .has-subtle-pale-pink-background-color{background-color:#fcf0ef}.wp-block-table.is-style-stripes{background-color:initial;border-collapse:inherit;border-spacing:0}.wp-block-table.is-style-stripes tbody tr:nth-child(odd){background-color:#f0f0f0}.wp-block-table.is-style-stripes.has-subtle-light-gray-background-color tbody tr:nth-child(odd){background-color:#f3f4f5}.wp-block-table.is-style-stripes.has-subtle-pale-green-background-color tbody tr:nth-child(odd){background-color:#e9fbe5}.wp-block-table.is-style-stripes.has-subtle-pale-blue-background-color tbody tr:nth-child(odd){background-color:#e7f5fe}.wp-block-table.is-style-stripes.has-subtle-pale-pink-background-color tbody tr:nth-child(odd){background-color:#fcf0ef}.wp-block-table.is-style-stripes td,.wp-block-table.is-style-stripes th{border-color:#0000}.wp-block-table.is-style-stripes{border-bottom:1px solid #f0f0f0}.wp-block-table .has-border-color td,.wp-block-table .has-border-color th,.wp-block-table .has-border-color tr,.wp-block-table .has-border-color>*{border-color:inherit}.wp-block-table table[style*=border-top-color] tr:first-child,.wp-block-table table[style*=border-top-color] tr:first-child td,.wp-block-table table[style*=border-top-color] tr:first-child th,.wp-block-table table[style*=border-top-color]>*,.wp-block-table table[style*=border-top-color]>* td,.wp-block-table table[style*=border-top-color]>* th{border-top-color:inherit}.wp-block-table table[style*=border-top-color] tr:not(:first-child){border-top-color:initial}.wp-block-table table[style*=border-right-color] td:last-child,.wp-block-table table[style*=border-right-color] th,.wp-block-table table[style*=border-right-color] tr,.wp-block-table table[style*=border-right-color]>*{border-right-color:inherit}.wp-block-table table[style*=border-bottom-color] tr:last-child,.wp-block-table table[style*=border-bottom-color] tr:last-child td,.wp-block-table table[style*=border-bottom-color] tr:last-child th,.wp-block-table table[style*=border-bottom-color]>*,.wp-block-table table[style*=border-bottom-color]>* td,.wp-block-table table[style*=border-bottom-color]>* th{border-bottom-color:inherit}.wp-block-table table[style*=border-bottom-color] tr:not(:last-child){border-bottom-color:initial}.wp-block-table table[style*=border-left-color] td:first-child,.wp-block-table table[style*=border-left-color] th,.wp-block-table table[style*=border-left-color] tr,.wp-block-table table[style*=border-left-color]>*{border-left-color:inherit}.wp-block-table table[style*=border-style] td,.wp-block-table table[style*=border-style] th,.wp-block-table table[style*=border-style] tr,.wp-block-table table[style*=border-style]>*{border-style:inherit}.wp-block-table table[style*=border-width] td,.wp-block-table table[style*=border-width] th,.wp-block-table table[style*=border-width] tr,.wp-block-table table[style*=border-width]>*{border-style:inherit;border-width:inherit}
+/*# sourceURL=https://help.openbee.com/wp-includes/blocks/table/style.min.css */
+</style>
+
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='pb-accordion-blocks-style-css' href='../../../../../wp-content/plugins/accordion-blocks/build/index-1.css?ver=1.5.0' type='text/css' media='all'>
+<link rel='stylesheet' id='related-posts-by-taxonomy-css' href='../../../../../wp-content/plugins/related-posts-by-taxonomy/includes/assets/css/styles-1.css?ver=6.9.4' type='text/css' media='all'>
+<link rel='stylesheet' id='same-category-posts-css' href='../../../../../wp-content/plugins/same-category-posts/same-category-posts-1.css?ver=6.9.4' type='text/css' media='all'>
+<link rel='stylesheet' id='swpm.common-css' href='../../../../../wp-content/plugins/simple-membership/css/swpm.common-1.css?ver=4.6.9' type='text/css' media='all'>
+<link rel='stylesheet' id='toc-screen-css' href='../../../../../wp-content/plugins/table-of-contents-plus/screen.min-1.css?ver=2411.1' type='text/css' media='all'>
+<style id='toc-screen-inline-css' type='text/css'>
+div#toc_container {width: 100%;}
+/*# sourceURL=toc-screen-inline-css */
+</style>
+<link rel='stylesheet' id='wpld-style-css' href='../../../../../wp-content/plugins/wp-engagement-like/assets/css/style-1.css?ver=6.9.4' type='text/css' media='all'>
+<link rel='stylesheet' id='wpml-menu-item-0-css' href='../../../../../wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/menu-item/style.min-1.css?ver=1' type='text/css' media='all'>
+<link rel='stylesheet' id='wpml-tm-admin-bar-css' href='../../../../../wp-content/plugins/sitepress-multilingual-cms/res/css/admin-bar-style.css?ver=486900' type='text/css' media='all'>
+<link rel='stylesheet' id='iknow-css' href='../../../../../wp-content/themes/iknow/assets/css/style.min-1.css?ver=1.2.7' type='text/css' media='all'>
+<link rel='stylesheet' id='chld_thm_cfg_child-css' href='../../../../../wp-content/themes/iknow-child/style-1.css?ver=1.2.6.1617360175' type='text/css' media='all'>
+<link rel='stylesheet' id='fontawesome-css' href='../../../../../wp-content/themes/iknow/assets/vendors/fontawesome/css/all.min-1.css?ver=5.12.0' type='text/css' media='all'>
+<link rel='stylesheet' id='wpdreams-asl-basic-css' href='../../../../../wp-content/plugins/ajax-search-lite/css/style.basic-1.css?ver=4.13.4' type='text/css' media='all'>
+<style id='wpdreams-asl-basic-inline-css' type='text/css'>
+
+					div[id*='ajaxsearchlitesettings'].searchsettings .asl_option_inner label {
+						font-size: 0px !important;
+						color: rgba(0, 0, 0, 0);
+					}
+					div[id*='ajaxsearchlitesettings'].searchsettings .asl_option_inner label:after {
+						font-size: 11px !important;
+						position: absolute;
+						top: 0;
+						left: 0;
+						z-index: 1;
+					}
+					.asl_w_container {
+						width: 100%;
+						margin: 40px auto 00px auto;
+						min-width: 200px;
+					}
+					div[id*='ajaxsearchlite'].asl_m {
+						width: 100%;
+					}
+					div[id*='ajaxsearchliteres'].wpdreams_asl_results div.resdrg span.highlighted {
+						font-weight: bold;
+						color: rgba(217, 49, 43, 1);
+						background-color: rgba(238, 238, 238, 1);
+					}
+					div[id*='ajaxsearchliteres'].wpdreams_asl_results .results img.asl_image {
+						width: 70px;
+						height: 70px;
+						object-fit: cover;
+					}
+					div[id*='ajaxsearchlite'].asl_r .results {
+						max-height: none;
+					}
+					div[id*='ajaxsearchlite'].asl_r {
+						position: absolute;
+					}
+				
+						.asl_s.asl_w {
+							background-color: rgba(255, 255, 255, 1) !important;
+							background-image: none !important;
+							-webkit-background-image: none !important;
+							-ms-background-image: none !important;
+						}
+					
+						div.asl_r.asl_w.vertical .results .item::after {
+							display: block;
+							position: absolute;
+							bottom: 0;
+							content: '';
+							height: 1px;
+							width: 100%;
+							background: #D8D8D8;
+						}
+						div.asl_r.asl_w.vertical .results .item.asl_last_item::after {
+							display: none;
+						}
+					 div.asl_w .probox .prosettings .innericon svg {
+    fill: #009995;
+}
+#ajaxsearchlite1 .probox, div.asl_w .probox {
+    
+    background-color: #fff;
+    border: 2px solid #009995;
+   
+}
+div.asl_w .probox .promagnifier .innericon svg {
+    fill: #009995;
+}
+#ajaxsearchlite1 .probox .proinput input, div.asl_w .probox .proinput input {
+
+    font-size: 1.4em;
+   
+}
+div.asl_s.searchsettings {
+    background: #fff;
+    box-shadow: 1px 1px 0 1px #eee;
+}
+/*# sourceURL=wpdreams-asl-basic-inline-css */
+</style>
+<link rel='stylesheet' id='wpdreams-asl-instance-css' href='../../../../../wp-content/plugins/ajax-search-lite/css/style-curvy-blue-1.css?ver=4.13.4' type='text/css' media='all'>
+<script type="text/javascript" src="../../../../../wp-includes/js/jquery/jquery.min-1.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="../../../../../wp-includes/js/jquery/jquery-migrate.min-1.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<link rel="https://api.w.org/" href="../../../../wp-json/index-1.htm"><link rel="alternate" title="JSON" type="application/json" href="../../../../wp-json/wp/v2/pages/916"><meta name="generator" content="WordPress 6.9.4">
+<link rel="canonical" href="index.htm">
+<link rel='shortlink' href='https://help.openbee.com/en/?p=916'>
+<meta name="generator" content="WPML ver:4.8.6 stt:61,1,4;">
+<!-- Stream WordPress user activity plugin v4.1.1 -->
+
+		<!-- Global site tag (gtag.js) - added by HT Easy Ga4 -->
+		<script>
+			window.dataLayer = window.dataLayer || [];
+			function gtag() { dataLayer.push(arguments); }
+
+			// Default: deny all tracking
+			gtag('consent', 'default', {
+				'ad_storage': 'denied',
+				'analytics_storage': 'denied',
+				'ad_user_data': 'denied',
+				'ad_personalization': 'denied'
+			});
+
+			// Load gtag script early; update permissions after consent
+			(function() {
+				const script = document.createElement('script');
+				script.async = true;
+				script.src = `https://www.googletagmanager.com/gtag/js?id=G-L1RR39827D`;
+				document.head.appendChild(script);
+			})();
+
+			gtag('js', new Date());
+			gtag('config', 'G-L1RR39827D');
+		</script>
+					<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+				<link rel="preload" as="style" href="../../../../../css-1?family=Open+Sans&display=swap">
+								<link rel="stylesheet" href="../../../../../css-1?family=Open+Sans&display=swap" media="all">
+				<link rel="icon" href="../../../../../wp-content/uploads/2021/03/cropped-openbee-200-32x32-1.png" sizes="32x32">
+<link rel="icon" href="../../../../../wp-content/uploads/2021/03/cropped-openbee-200-192x192-1.png" sizes="192x192">
+<link rel="apple-touch-icon" href="../../../../../wp-content/uploads/2021/03/cropped-openbee-200-180x180-1.png">
+<meta name="msapplication-TileImage" content="https://help.openbee.com/wp-content/uploads/2021/03/cropped-openbee-200-270x270.png">
+		<style type="text/css" id="wp-custom-css">
+			.panel.is-light .panel-heading {
+    background-color: #009995;
+	color: white;}
+
+button.is-link.is-outlined.is-focused, .button.is-link.is-outlined.is-hovered, .button.is-link.is-outlined:focus, .button.is-link.is-outlined:hover {
+    background-color: #009995;
+    border-color: #009995;
+    color: #fff;
+}
+
+a {
+    color: #009995;
+    cursor: pointer;
+    text-decoration: none;
+}
+.button.is-link.is-outlined {
+    background-color: transparent;
+    border-color: #009995;
+    color: #009995;
+}
+.navbar-link.is-active, .navbar-link:focus, .navbar-link:focus-within, .navbar-link:hover, a.navbar-item.is-active, a.navbar-item:focus, a.navbar-item:focus-within, a.navbar-item:hover {
+    background-color: #fafafa;
+    color: #009995;
+}
+.hero.is-primary.is-bold {
+   background-image: url("../../../../../wp-content/uploads/2021/04/MicrosoftTeams-image-1-1.jpg");
+  background-repeat: no-repeat;
+	background-position: center center ;
+	background-size:cover;
+}
+/*#mycatid-1 {
+	background-image: url("http://faq.openbee.com/wp-content/uploads/2021/02/private-access-02.png");
+background-repeat: no-repeat;
+	background-position:top right;}*/
+
+article section.section {
+    padding: 1rem 1.5rem;
+}
+
+
+.bg-image #ajaxsearchlite1 {	
+width: 50% !important;
+	margin: auto;
+}
+.container {
+    max-width: 1480px;
+}
+.hero-body {
+    padding: 5rem 1.5rem;
+}
+.home .footer {	
+position: fixed;
+width: 100%;
+bottom: 0px;
+}
+.navbar-dropdown a.navbar-item {
+    padding-right: 2rem;
+}
+pre{
+	background-color:#222222;
+	color:white;
+}
+th{
+	background-color:#F0F0F0;
+	border:1px solid #cccccc !important;
+	font-size: 0.89em;
+}
+
+table td{
+
+	border: 1px solid #cccccc !important;
+	font-size: 0.89em;
+}
+table {
+    margin: 0 0 1.5em;
+    width: 100%;
+    table-layout: fixed;
+	  overflow-x: auto;
+	border-color:
+
+}
+
+.swpm-edit-profile-form table td{
+
+	border: 0px solid #FFF !important;
+	font-size: 0.89em;
+}
+
+.content figure {
+    margin-left: -1em;
+    margin-right: -1em;
+    text-align: -webkit-center;
+
+}
+.breadcrumb a {
+    align-items: center;
+    color: #009995;
+    display: flex;
+    justify-content: center;
+    padding: 0 .75em;
+}
+.toc_wrap_right {
+    float: initial;
+    margin-left: 0px;
+}
+
+#toc_container p.toc_title {
+    font-size: x-large;
+}
+
+a.nodeSel {
+  background-color: #009995;
+  color: #ffffff;
+	border-radius: 4px;
+	padding: 0px 4px;
+}
+.dtree a.nodeSel {
+    text-decoration: none;
+    !important: ;
+}
+a.node {
+	color: gray;
+}
+img[id^=ipge] {
+
+display: none;
+}
+.widgettitle {
+	display: none;
+}
+.home #totalrating-widget-60707103-666c-40c3-a0b5-a5aeca56c120 {
+	display: none;
+}
+#toc_container href= widgettitle
+{
+	display: none;
+}
+
+/*Page liste plugin*/
+ul.children {
+    margin-left: 1rem;
+}
+
+.btn02 {
+display: inline-block;
+    background-color: #edbe00;
+    /*font-family: Comfortaa,cursive;*/
+    color: #f8fafd;
+    border-radius: 999px;
+    border: none;
+    padding: 0.5em 1.5em 0.45em;
+    text-decoration: none;
+    cursor: pointer;
+    -webkit-transition: all .2s;
+    -o-transition: all .2s;
+    transition: all .2s;
+    -webkit-transform: perspective(100px) translateZ(0);
+    transform: perspective(100px) translateZ(0);
+    filter: drop-shadow(0 5px 15px
+ rgba(40,40,40,0));
+}
+
+#swpm-registration-form table td{
+	border:none !important;
+}
+.home #st-1{
+		display: none;
+}
+.home .wpra-reactions-container {
+		display:none;
+}
+
+.home #membership {
+		display:none;
+}
+.no-results {
+	display:none;
+}
+.home .homeBlock01 {
+    align-content: center;
+    /*background-color: #f8fafd;*/
+    /*margin: -2%;*/
+}
+.panel.is-light .panel-heading{
+	   background-image: url("../../../../../wp-content/uploads/2021/04/MicrosoftTeams-image-1-1.jpg");
+  background-repeat: no-repeat;
+	background-position: center center ;
+	background-size:cover;
+}
+#ajaxsearchlite1{z-index:10;}
+
+
+.cell.aside{
+	width: 50%;
+  margin: auto;
+}
+div#toc_container{
+	display:none;
+}
+.sectionMacroRow{
+	display:flex;
+	padding:10px;
+}
+.message-content{
+	padding:10px;
+}
+
+ul.parent-sidebar-menu li.page_item{
+	padding-left: 8px;
+}
+li.page_item a{
+	margin-left: 5px;	
+}
+
+li.has_children:before {
+ background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAFVBMVEX///9wcHBwcHBwcHBwcHBwcHBwcHA3RenHAAAABnRSTlMAZoiZzN091q78AAAAH0lEQVQIW2NgIA44wxhqAlAGcyJMKAxdBK7GCUoTDwCd9gIQsibF/QAAAABJRU5ErkJggg==) scroll -6px 5px no-repeat;
+	content:"";
+  width: 16px;
+  height: 16px;
+	position: absolute;
+}
+li.current_page_item{
+	font-weight: 500 !important;
+}
+li.page_item {
+	font-weight: initial;
+}
+.h3-product-title-download{
+	margin:0px !important;
+}
+.product-list-element{
+	    margin-bottom: 0.5em !important;
+}
+.btnsGreen a {
+	background-color:#339b9a;
+	padding: 6px 15px;
+  border: solid 2px transparent;
+}
+.btnsGreen a:hover {
+	color : #339b9a;
+	border: solid 2px #339b9a;
+	background-color:white;
+}
+.btnsWhiteGreen a {
+	color: #339b9a;
+	background-color:white;
+	padding: 6px 15px;
+  border: solid 2px #339b9a;
+}
+.btnsWhiteGreen a:hover {
+	color : white;
+	border: solid 2px white;
+	background-color:#339b9a;
+}
+mark{
+	  border-radius: 4px;
+    padding: 1px 4px;
+    margin: 0px 4px;
+    text-transform: uppercase;
+    font-size: .8em;
+	font-weight:500;
+}		</style>
+		
+</head>
+
+<body class="wp-singular page-template-default page page-id-916 page-child parent-pageid-818 logged-in admin-bar no-customize-support wp-custom-logo wp-theme-iknow wp-child-theme-iknow-child ">
+		<div id="wpadminbar" class="nojq nojs">
+						<div class="quicklinks" id="wp-toolbar" role="navigation" aria-label="Toolbar">
+				<ul role='menu' id='wp-admin-bar-root-default' class="ab-top-menu"><li role='group' id='wp-admin-bar-wp-logo' class="menupop"><a class='ab-item' role="menuitem" aria-expanded="false" href='https://help.openbee.com/wp-admin/about.php'><span class="ab-icon" aria-hidden="true"></span><span class="screen-reader-text">About WordPress</span></a><div class="ab-sub-wrapper"><ul role='menu' aria-label='About WordPress' id='wp-admin-bar-wp-logo-default' class="ab-submenu"><li role='group' id='wp-admin-bar-about'><a class='ab-item' role="menuitem" href='https://help.openbee.com/wp-admin/about.php'>About WordPress</a></li><li role='group' id='wp-admin-bar-contribute'><a class='ab-item' role="menuitem" href='https://help.openbee.com/wp-admin/contribute.php'>Get Involved</a></li></ul><ul role='menu' aria-label='About WordPress' id='wp-admin-bar-wp-logo-external' class="ab-sub-secondary ab-submenu"><li role='group' id='wp-admin-bar-wporg'><a class='ab-item' role="menuitem" href='https://wordpress.org/'>WordPress.org</a></li><li role='group' id='wp-admin-bar-documentation'><a class='ab-item' role="menuitem" href='https://wordpress.org/documentation/'>Documentation</a></li><li role='group' id='wp-admin-bar-learn'><a class='ab-item' role="menuitem" href='https://learn.wordpress.org/'>Learn WordPress</a></li><li role='group' id='wp-admin-bar-support-forums'><a class='ab-item' role="menuitem" href='https://wordpress.org/support/forums/'>Support</a></li><li role='group' id='wp-admin-bar-feedback'><a class='ab-item' role="menuitem" href='https://wordpress.org/support/forum/requests-and-feedback'>Feedback</a></li></ul></div></li><li role='group' id='wp-admin-bar-site-name' class="menupop"><a class='ab-item' role="menuitem" aria-expanded="false" href='https://help.openbee.com/wp-admin/'>Help Open Bee</a><div class="ab-sub-wrapper"><ul role='menu' aria-label='Help Open Bee' id='wp-admin-bar-site-name-default' class="ab-submenu"><li role='group' id='wp-admin-bar-dashboard'><a class='ab-item' role="menuitem" href='https://help.openbee.com/wp-admin/'>Dashboard</a></li></ul></div></li></ul><ul role='menu' id='wp-admin-bar-top-secondary' class="ab-top-secondary ab-top-menu"><li role='group' id='wp-admin-bar-my-account' class="menupop with-avatar"><a class='ab-item' role="menuitem" aria-expanded="false" href='https://help.openbee.com/wp-admin/profile.php'>Howdy, <span class="display-name">d.mahon@groupe-delta.com</span><img alt='' src='../../../../../avatar/a1397f6c606a689b566ddbd0ec88aa3802fb231c71f0c9986c41d6be30dcf120.jpg?s=26&#038;d=mm&#038;r=g' srcset='../../../../../avatar/a1397f6c606a689b566ddbd0ec88aa3802fb231c71f0c9986c41d6be30dcf120-2.jpg 2x?s=52&#038;d=mm&#038;r=g 2x' class='avatar avatar-26 photo' height='26' width='26' decoding='async'></a><div class="ab-sub-wrapper"><ul role='menu' aria-label='Howdy, d.mahon@groupe-delta.com' id='wp-admin-bar-user-actions' class="ab-submenu"><li role='group' id='wp-admin-bar-user-info'><a class='ab-item' role="menuitem" href='https://help.openbee.com/wp-admin/profile.php'><img alt='' src='../../../../../avatar/a1397f6c606a689b566ddbd0ec88aa3802fb231c71f0c9986c41d6be30dcf120-1.jpg?s=64&#038;d=mm&#038;r=g' srcset='../../../../../avatar/a1397f6c606a689b566ddbd0ec88aa3802fb231c71f0c9986c41d6be30dcf120-3.jpg 2x?s=128&#038;d=mm&#038;r=g 2x' class='avatar avatar-64 photo' height='64' width='64' decoding='async'><span class='display-name'>d.mahon@groupe-delta.com</span><span class='display-name edit-profile'>Edit Profile</span></a></li><li role='group' id='wp-admin-bar-logout'><a class='ab-item' role="menuitem" href='https://help.openbee.com/en/adminweb/?action=logout&_wpnonce=1ae754f614'>Log Out</a></li></ul></div></li><li role='group' id='wp-admin-bar-search' class="admin-bar-search"><div class="ab-item ab-empty-item" tabindex="-1" role="menuitem"><form action="https://help.openbee.com/en/" method="get" id="adminbarsearch"><input class="adminbar-input" name="s" id="adminbar-search" type="text" value="" maxlength="150"><label for="adminbar-search" class="screen-reader-text">Search</label><input type="submit" class="adminbar-button" value="Search"></form></div></li></ul>			</div>
+		</div>
+
+		
+<header>
+	        <a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+		        <nav class="navbar  is-spaced has-shadow" role="navigation" aria-label="Main Navigation">
+            <div class="container">
+                <div class="navbar-brand">
+					<a href="https://help.openbee.com/en/" class="navbar-item" rel="home"><img width="112" height="28" src="../../../../../wp-content/uploads/2021/03/openbee112-1.png" class="custom-logo" alt="Help Open Bee" decoding="async"></a>					
+                    <a href="#" role="button" class="navbar-burger burger" id="navigation-burger" aria-label="Menu" aria-expanded="false" data-target="main-menu">
+                        <span aria-hidden="true"></span>
+                        <span aria-hidden="true"></span>
+                        <span aria-hidden="true"></span>
+                    </a>
+                </div>
+
+                <div id="main-menu" class="navbar-menu">
+                    <div class="navbar-start">
+						                    </div>
+
+                    <div class="navbar-end">
+						<a class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-14 navbar-item" title="Home" href="https://help.openbee.com/en/"><span>Home</span></a>
+<div class="navbar-item has-dropdown is-hoverable" data-target="dropdown"><!-- START DROPDOWN-->
+<a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-11242 navbar-item dropdown navbar-link" title="Open Bee Products" href="https://help.openbee.com/#" id="menu-item-11242"><span>Open Bee Products</span></a><div class="navbar-dropdown"><a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-11243 navbar-item" title="Open Bee™ API" href="../../../index.htm"><span>Open Bee™ API</span></a>
+<a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-11246 navbar-item" title="Open Bee™ Sync (FR)" href="https://help.openbee.com/fr/open-bee-sync-6-2/"><span>Open Bee™ Sync (FR)</span></a>
+<a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-11244 navbar-item" title="Open Bee™ Portal (FR)" href="https://help.openbee.com/fr/open-bee-portal/"><span>Open Bee™ Portal (FR)</span></a>
+<a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-11247 navbar-item" title="Open Bee™ Mobile (FR)" href="https://help.openbee.com/fr/open-bee-mobile/"><span>Open Bee™ Mobile (FR)</span></a>
+<a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-11248 navbar-item" title="All products..." href="/en/#allproducts"><span>All products...</span></a>
+</div><!-- END LEVEL -->
+</div><!-- END DROPDOWN-->
+<a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1517 navbar-item" title="Log In | Log Out" href="https://help.openbee.com/en/membership-login/"><span>Log In | Log Out</span></a>
+<a class="menu-item menu-item-type-post_type menu-item-object-page menu-item-28331 navbar-item" title="Open Bee™ Gateway" rel="page" href="https://help.openbee.com/en/open-bee-gateway/"><span>Open Bee™ Gateway</span></a>
+<a class="menu-item wpml-ls-slot-45 wpml-ls-item wpml-ls-item-en wpml-ls-current-language wpml-ls-menu-item wpml-ls-first-item wpml-ls-last-item menu-item-type-wpml_ls_menu_item menu-item-object-wpml_ls_menu_item menu-item-wpml-ls-45-en navbar-item" title="
+            English" href="index.htm"><span>
+            <img class="wpml-ls-flag" src="../../../../../wp-content/plugins/sitepress-multilingual-cms/res/flags/en-1.svg" alt=""><span class="wpml-ls-native" lang="en">English</span></span></a>
+                                           </div>
+                </div>
+            </div>
+        </nav>
+	</header>
+<section class="hero  is-primary is-bold" id="content">
+    <div class="hero-body">
+        <div class="container has-text-centered">
+            <h1 class="title is-3 is-family-secondary is-uppercase">
+				Workflow tasks (deprecated)            </h1>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="columns is-desktop">
+            <div class="column is-two-thirds-desktop">
+									
+<div class="level">
+    <div class="level-left">
+        <nav class="breadcrumb is-size-7" aria-label="breadcrumbs">
+            <ul>
+                <li><a href="https://help.openbee.com/en/">Home</a></li>
+                <li class="is-active"><a href="index.htm" aria-current="page">Workflow tasks (deprecated)</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</div>
+
+<article id="post-916" class="card post-916 page type-page status-publish hentry">
+	    <div class="card-content">
+        <div class="content">
+			
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"><p><img decoding="async" width="88" height="17" class="wp-image-972" style="width: 88px;" src="../../../../../wp-content/uploads/2021/07/DEPRECATED.png" alt="">&nbsp;Some endpoints in this page are now deprecated. It&#8217;s no longer recommended to use endpoints with this information.&nbsp;Click on it to access to the new endpoint.</p></blockquote>
+
+
+
+<div id="toc_container" class="toc_wrap_right no_bullets"><ul class="toc_list"><li><ul><li></li></ul></li><li><ul><li></li></ul></li><li><ul><li></li><li></li></ul></li><li><ul><li></li></ul></li><li><ul><li></li><li></li></ul></li></ul></div>
+<h2 class="wp-block-heading" id="Workflowtasks-/wf/tasks/count"><span id="wftaskscount">/wf/tasks/count</span></h2>
+
+
+
+<h3 class="wp-block-heading" id="Workflowtasks-_Toc318295835MethodGET"><span id="Method_GET">Method GET</span></h3>
+
+
+
+<p>Return the number of documents awaiting in a workflow for the current user.&nbsp;</p>
+
+
+
+<p><span style="text-decoration: underline;">Parameters:</span>&nbsp;none</p>
+
+
+
+<p><span style="text-decoration: underline;">Response:</span><br>Headers: &nbsp;HTTP 200<br>Body:</p>
+
+
+
+<pre class="wp-block-code"><code>
+wfTasksCount: {
+    total: 50,
+    overdue: 15
+}</code></pre>
+
+
+
+<p>Fields of the &#8220;wfTasksCount&#8221; object:</p>
+
+
+
+<figure class="wp-block-table is-style-stripes"><table><tbody><tr><td>total</td><td>The total number of documents</td></tr><tr><td>overdue</td><td>The total number of documents overdue</td></tr></tbody></table></figure>
+
+
+
+<p><span style="text-decoration: underline;">Example:</span></p>
+
+
+
+<pre class="wp-block-code"><code>curl -X GET http://user:pwd@dms.myopenbee.com/ws/v2/wf/tasks/count</code></pre>
+
+
+
+<h2 class="wp-block-heading" id="Workflowtasks-/wf/tasksYellow(Deprecated)"><span id="wftasks">/wf/tasks</span></h2>
+
+
+
+<h3 class="wp-block-heading" id="Workflowtasks-MethodGET"><span id="Method_GET-2">Method GET  <img decoding="async" width="88" height="17" class="wp-image-972" style="width: 88px;" src="../../../../../wp-content/uploads/2021/07/DEPRECATED.png" alt=""> </span></h3>
+
+
+
+<p>Return the list of documents awaiting in a workflow that must be processed by the current user.&nbsp;</p>
+
+
+
+<p><span style="text-decoration: underline;">Parameters:</span>&nbsp;none</p>
+
+
+
+<p><span style="text-decoration: underline;">Response:</span><br>Headers: &nbsp;HTTP 200<br>Body:</p>
+
+
+
+<pre class="wp-block-code"><code>wfTasks: {
+    overdue: {
+        wfTask: {
+            uri: "https://dms.myopenbee.org/ws/v2/wf/task/2",
+            idTask:  2,
+            workflow: "Validation des factures",
+            name: "Valider la facture",
+            documentName: "Facture OpenBee"  
+            dueDate: "2012-11-12T12:00:00",
+            timeLeft: "5658", 
+            doneDate : null,
+            assignTo : {
+                ...
+            },
+            processedBy: : null,
+            comment: null, 
+        },
+        wfTask: {
+            ...
+        },
+        ...
+    }, 
+    inTime: {
+        wfTask: {
+            ...
+        },
+        wfTask: {
+            ...
+        },
+        ....
+    }  
+}</code></pre>
+
+
+
+<p><span style="text-decoration: underline;">Example:</span></p>
+
+
+
+<pre class="wp-block-code"><code>curl -X GET http://user:pwd@dms.myopenbee.com/ws/v2/wf/tasks</code></pre>
+
+
+
+<h2 class="wp-block-heading" id="Workflowtasks-/wf/task/{idTask}"><span id="wftaskidTask">/wf/task/{idTask}</span></h2>
+
+
+
+<h3 class="wp-block-heading" id="Workflowtasks-MethodGETYellow(Deprecated)"><span id="Method_GETnbsp">Method GET&nbsp;<img decoding="async" width="88" height="17" class="wp-image-972" style="width: 88px;" src="../../../../../wp-content/uploads/2021/07/DEPRECATED.png" alt=""></span></h3>
+
+
+
+<p>Get information about a document to be processed in the workflow&nbsp;</p>
+
+
+
+<p><span style="text-decoration: underline;">Parameters:</span></p>
+
+
+
+<ul class="wp-block-list"><li>idTask – int – the task ID (URI included)</li></ul>
+
+
+
+<p><span style="text-decoration: underline;">Response:</span><br>Headers: &nbsp;<br>HTTP 200</p>
+
+
+
+<p><span style="text-decoration: underline;">Body:</span></p>
+
+
+
+<pre class="wp-block-code"><code>wfTask: {
+    uri: "https://dms.myopenbee.org/ws/v2/wf/task/2", 
+    idTask: 2,
+    workflow: "Validation des factures",
+    name: "Valider la facture",
+    msgOk: "Facture validée",
+    msgKo: "Facture refusée",
+    signable: "true|false", 
+    dueDate: "2012-11-12T12:00:00", 
+    timeLeft: "5658", 
+    doneDate : null, 
+    assignTo : {
+        ...
+    }, 
+    processedBy: : null,
+    comment: null, 
+    document : {
+    ...
+    }, 
+    metadatas : {
+            metadata : {
+            ...
+        }, 
+            metadata : {
+            ...
+        }, 
+        ...
+    }
+}</code></pre>
+
+
+
+<p>Fields of the &#8220;wfTask&#8221; object:&nbsp;</p>
+
+
+
+<figure class="wp-block-table is-style-stripes"><table><tbody><tr><td>uri</td><td>The task URI</td></tr><tr><td>idTask</td><td>Unique task identifier</td></tr><tr><td>workflow</td><td>The name of the workflow concerned by this task</td></tr><tr><td>name</td><td>The name of the task</td></tr><tr><td>msgOk</td><td>A name human readable message to describe the validate action of this task</td></tr><tr><td>msgKo</td><td>Opposite of &#8220;msg_ok&#8221;</td></tr><tr><td>signable</td><td>The document is signable during this task</td></tr><tr><td>dueDate</td><td>The deadline to process this document</td></tr><tr><td>timeLeft</td><td>The time left before the deadline on this task. It&#8217;s a number of seconds. It will be negative if the task is overdue.</td></tr><tr><td>doneDate**</td><td>Date on which the task has been processed. Null if the task is not yet done.</td></tr><tr><td>assignTo**</td><td>The user or group who is (or has been) in charge to perform the task. See this&nbsp;<a href="https://help.openbee.com/open-bee-api/rest-v2/common-schemas/" data-type="page" data-id="886">section</a>&nbsp;for details on user and group object.</td></tr><tr><td>processedBy**</td><td>The user who processed the task. See this&nbsp;<a href="https://help.openbee.com/open-bee-api/rest-v2/common-schemas/" data-type="page" data-id="886">section</a>&nbsp;for details on user and group object.</td></tr><tr><td>processAction**</td><td>Does the task was &#8220;validated&#8221; or &#8220;refused&#8221;:null : the task is not yet processed0: the task has been refused1: the task has been validated</td></tr><tr><td>comment**</td><td>A optional comment that has been added when processing the task</td></tr><tr><td>metadatas</td><td>Metadatas&nbsp;of the document</td></tr><tr><td>document</td><td>Document object as describe in the common schema&nbsp;<a href="https://help.openbee.com/open-bee-api/rest-v2/common-schemas/" data-type="page" data-id="886">section</a></td></tr><tr><td>links</td><td>Links to other documents as describe in GET /document/{idDocument}.&nbsp;</td></tr></tbody></table></figure>
+
+
+
+<p><img decoding="async" src="http://docs.openbee.com/s/fr_FR/5515/dc14a8a1bb8ff5f410b8fec10fffebe66c51617e.14/_/images/icons/emoticons/information.png" alt="(info)">&nbsp; Attributes with **&nbsp;are implemented since version 6.1.0 of the DMS&nbsp;</p>
+
+
+
+<p><span style="text-decoration: underline;">Example:</span></p>
+
+
+
+<pre class="wp-block-code"><code>curl -X GET http://user:pwd@dms.myopenbee.com/ws/v2/wf/task/27</code></pre>
+
+
+
+<h3 class="wp-block-heading" id="Workflowtasks-wf_task_POSTMethodPOSTYellow(Deprecated)"><span id="Method_POSTnbsp">Method POST&nbsp;<img decoding="async" width="88" height="17" class="wp-image-972" style="width: 88px;" src="../../../../../wp-content/uploads/2021/07/DEPRECATED.png" alt=""></span></h3>
+
+
+
+<p>Validate or refuse a document.&nbsp;</p>
+
+
+
+<p><span style="text-decoration: underline;">Parameters:</span></p>
+
+
+
+<ul class="wp-block-list"><li>idTask – int – the task ID (URI included)</li><li>valid – boolean – Does this task is validated?</li><li>comment – string – optional &#8211; an additional comment to associate with this task</li><li>metadatas – array – optional – a field to change the metadatas&nbsp;of the document. See&nbsp;<a href="https://help.openbee.com/open-bee-api/rest-v2/filing-categories-metadata-lists/" data-type="page" data-id="892">/document POST</a>&nbsp;for more detail about this field</li><li>next &#8211; optional &#8211; json string &#8211; &nbsp;a &nbsp;array of key-value structured&nbsp;as a JSON string. Keys are the id task and values are actor&#8217;s ID &nbsp;Possible values are return by&nbsp;&nbsp;by&nbsp;wf/task/check.&nbsp;</li></ul>
+
+
+
+<pre class="wp-block-code"><code>{
+    "15": "8",
+    "17": "null",
+}</code></pre>
+
+
+
+<p><br><span style="text-decoration: underline;">Response:&nbsp;</span><br>Headers: &nbsp;<br>HTTP 200<br>Content-Location: an URI to the next task the user must process (if any)</p>
+
+
+
+<p><span style="text-decoration: underline;">Example:</span></p>
+
+
+
+<pre class="wp-block-code"><code>curl -v  -X POST   -F "valid=true" -F "next={'10':'2','4':'1'}" -F "comment=myComment" -F "metadatas&#91;114]=new_title" -F "metadatas&#91;116]=4500" http://user:pwd@dms.myopenbee.com/ws/v2/wf/task/3</code></pre>
+
+
+
+<h2 class="wp-block-heading" id="Workflowtasks-/wf/task/check/{idTask}"><span id="wftaskcheckidTask">/wf/task/check/{idTask}</span></h2>
+
+
+
+<h3 class="wp-block-heading" id="Workflowtasks-MethodPOST"><span id="Method_POST">Method POST  <img decoding="async" width="88" height="17" class="wp-image-972" style="width: 88px;" src="../../../../../wp-content/uploads/2021/07/DEPRECATED.png" alt=""> </span></h3>
+
+
+
+<p>Check if additional information must be collected from the end user in order to validate this task.</p>
+
+
+
+<p><span style="text-decoration: underline;">Parameters:</span></p>
+
+
+
+<ul class="wp-block-list"><li>idTask – int – the task ID (URI included)</li><li>valid – boolean – does this task is going to be validated or rejected?</li><li>metadatas – array – optional – a field to change the metadatas&nbsp;of the document. See&nbsp;/document POST&nbsp;for more detail about this field</li></ul>
+
+
+
+<p><span style="text-decoration: underline;">Response:</span><br>Headers: &nbsp;<br>HTTP 200</p>
+
+
+
+<p>Body:</p>
+
+
+
+<pre class="wp-block-code"><code>wfTaskCheck: {
+    uriTask: "https://dms.myopenbee.org/ws/v2/wf/task/2", 
+    idTask: 2, 
+    kind: "ALL",
+    select: &#91;
+          {
+            id: 15,
+            name: "Signer",
+            actor: "Utilisateurs",
+            nextActors: {
+                actor: {
+                    name: "Ali",
+                    id: 15
+                },
+                actor: {
+                    name: "Yassine",
+                    id: 8
+                },
+            }
+        },
+        {
+            id: 17,
+            name: "Payer",
+            actor: "Isabelle", 
+            nextActors: {}
+        },
+        ....           
+    ],     
+}</code></pre>
+
+
+
+<p>wfTaskCheck :</p>
+
+
+
+<figure class="wp-block-table is-style-stripes"><table><tbody><tr><td>uriTask</td><td>The task URI</td></tr><tr><td>idTask</td><td>Unique task identifier</td></tr><tr><td>kind</td><td>&#8220;ALL&#8221; : you must select the next user for&nbsp;<strong>all</strong>&nbsp;the tasks present in the attribute &#8220;select&#8221;&#8221;ONE&#8221;: you must select&nbsp;<strong>one</strong>&nbsp;of the task present in the attribute &#8220;select&#8221; and eventually select an user for this task</td></tr><tr><td>select</td><td>a list of task</td></tr></tbody></table></figure>
+
+
+
+<p>task:</p>
+
+
+
+<figure class="wp-block-table is-style-stripes"><table><tbody><tr><td>name</td><td>task name</td></tr><tr><td>actor</td><td>name of task&#8217;s actor : can be a group name</td></tr><tr><td>nextActors</td><td>when the task is affected to a group, this field contains the list of users that can handle the next task.</td></tr></tbody></table></figure>
+
+
+
+<p>actor:</p>
+
+
+
+<figure class="wp-block-table is-style-stripes"><table><tbody><tr><td>name</td><td>actor&#8217;s name</td></tr><tr><td>id</td><td>actor&#8217;s ID</td></tr><tr><td>url&nbsp;<img decoding="async" src="http://docs.openbee.com/s/fr_FR/5515/dc14a8a1bb8ff5f410b8fec10fffebe66c51617e.14/_/images/icons/emoticons/warning.png" alt="(avertissement)">&nbsp;not yet implemented</td><td>URL of the&nbsp;actor&#8217;s picture</td></tr></tbody></table></figure>
+
+
+
+<p><span style="text-decoration: underline;">Example:</span></p>
+
+
+
+<pre class="wp-block-code"><code>curl -v  -X POST   -F "valid=true" -F "metadatas&#91;114]=new_title" -F "metadatas&#91;116]=4500" http://user:pwd@dms.myopenbee.com/ws/v2/wf/task/check/3</code></pre>
+
+
+
+<h2 class="wp-block-heading" id="Workflowtasks-/wf/document/{idDocument}"><span id="wfdocumentidDocument">/wf/document/{idDocument}</span></h2>
+
+
+
+<h3 class="wp-block-heading" id="Workflowtasks-MethodGETYellow(Deprecated).1"><span id="Method_GETnbsp-2">Method GET&nbsp;<img decoding="async" width="88" height="17" class="wp-image-972" style="width: 88px;" src="../../../../../wp-content/uploads/2021/07/DEPRECATED.png" alt=""></span></h3>
+
+
+
+<p>Get information about a given document flow inside Workflows</p>
+
+
+
+<p><span style="text-decoration: underline;">Parameters:</span></p>
+
+
+
+<ul class="wp-block-list"><li>idDocument – int – ID of a document (URI included)</li></ul>
+
+
+
+<p><span style="text-decoration: underline;">Response:</span><br>Headers: &nbsp;&nbsp;HTTP 200</p>
+
+
+
+<p>Body:</p>
+
+
+
+<pre class="wp-block-code"><code>wfDocument: {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;uri: "https://dms.myopenbee.org/ws/v2/wf/document/152",&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;document: {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;...
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;},&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tasksHistory: {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;wfTask: {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;uri: "https://dms.myopenbee.org/ws/v2/wf/task/2",
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;idTask:&nbsp; 2,
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;workflow: "Validation des factures",
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;name: "Valider la facture",
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;documentName: "Facture OpenBee"&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dueDate: "2012-11-12T12:00:00",
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;timeLeft: null,
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;doneDate : "2012-11-11T14:45:58"
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;assignTo : {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;...
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;},
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;processedBy: : {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;...
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;},
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;comment: "a comment",&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;},
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;wfTask: {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;...
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;},
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;....
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;}</code></pre>
+
+
+
+<p><span style="text-decoration: underline;">Example:</span></p>
+
+
+
+<pre class="wp-block-code"><code>curl -X GET http://user:pwd@dms.myopenbee.com/ws/v2/wf/document/152</code></pre>
+
+
+
+<h3 class="wp-block-heading" id="Workflowtasks-MethodDELETE"><span id="Method_DELETE">Method DELETE</span></h3>
+
+
+
+<p>This method allows you to remove a document of a workflow.<br><strong>It requires administrator or supervisor role in the Workflow.</strong></p>
+
+
+
+<p><span style="text-decoration: underline;">Parameters:</span></p>
+
+
+
+<ul class="wp-block-list"><li>idDocument – int – ID of a document (URI included)</li></ul>
+
+
+
+<p><span style="text-decoration: underline;">Response:</span>&nbsp;<br>Headers: &nbsp;&nbsp;HTTP 200</p>
+
+
+
+<p><span style="text-decoration: underline;">Body:</span> empty&nbsp;</p>
+<br>
+<div class="wpld-question">
+    Cela vous a été utile ? Donnez-nous votre avis 😊
+</div>
+
+<div class="wpld-container" data-post="916">
+
+
+    <button class="wpld-like" data-vote="like">👍 Like</button>
+    <button class="wpld-dislike" data-vote="dislike">👎 Dislike</button>
+
+    <!-- Champ remarque (caché par défaut) -->
+    <div class="wpld-remark-box" style="display:none; margin-top:10px;">
+        <textarea class="wpld-remark" placeholder="Merci de nous laisser votre remarque ..." rows="3" style="width:100%;"></textarea>
+        <button class="wpld-send-dislike button button-primary" style="margin-top:13px;">
+            OK
+        </button>
+    </div>
+
+    <div class="wpld-result"></div>
+
+
+
+</div>
+
+
+        </div>
+		    </div>
+</article>									            </div>
+            <div class="column">
+				
+
+
+<aside id="sidebar">
+	<div id="ajaxsearchlitewidget-6" class="widget AjaxSearchLiteWidget box"><h4 class="title is-size-4"> </h4><div class="asl_w_container asl_w_container_1" data-id="1" data-instance="1">
+	<div id='ajaxsearchlite1' data-id="1" data-instance="1" class="asl_w asl_m asl_m_1 asl_m_1_1">
+		<div class="probox">
+
+	
+	<div class='prosettings' style='display:none;' data-opened="0">
+				<div class='innericon'>
+			<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="22" height="22" viewbox="0 0 512 512" enable-background="new 0 0 512 512" xml:space="preserve">
+					<polygon transform="rotate(90 256 256)" points="142.332,104.886 197.48,50 402.5,256 197.48,462 142.332,407.113 292.727,256 "></polygon>
+				</svg>
+		</div>
+	</div>
+
+	
+	
+	<div class='proinput'>
+		<form role="search" action='#' autocomplete="off" aria-label="Search form">
+			<input aria-label="Search input" type='search' class='orig' tabindex="0" name='phrase' placeholder=' Search here..' value='' autocomplete="off">
+			<input aria-label="Search autocomplete input" type='text' class='autocomplete' tabindex="-1" name='phrase' value='' autocomplete="off" disabled/="">
+			<input type='submit' value="Start search" style='width:0; height: 0; visibility: hidden;'>
+		</form>
+	</div>
+
+	
+	
+	<button class='promagnifier' tabindex="0" aria-label="Search magnifier button">
+				<span class='innericon' style="display:block;">
+			<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="22" height="22" viewbox="0 0 512 512" enable-background="new 0 0 512 512" xml:space="preserve">
+					<path d="M460.355,421.59L353.844,315.078c20.041-27.553,31.885-61.437,31.885-98.037
+						C385.729,124.934,310.793,50,218.686,50C126.58,50,51.645,124.934,51.645,217.041c0,92.106,74.936,167.041,167.041,167.041
+						c34.912,0,67.352-10.773,94.184-29.158L419.945,462L460.355,421.59z M100.631,217.041c0-65.096,52.959-118.056,118.055-118.056
+						c65.098,0,118.057,52.959,118.057,118.056c0,65.096-52.959,118.056-118.057,118.056C153.59,335.097,100.631,282.137,100.631,217.041
+						z"></path>
+				</svg>
+		</span>
+	</button>
+
+	
+	
+	<div class='proloading'>
+
+		<div class="asl_loader"><div class="asl_loader-inner asl_simple-circle"></div></div>
+
+			</div>
+
+			<div class='proclose'>
+			<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="12" height="12" viewbox="0 0 512 512" enable-background="new 0 0 512 512" xml:space="preserve">
+				<polygon points="438.393,374.595 319.757,255.977 438.378,137.348 374.595,73.607 255.995,192.225 137.375,73.622 73.607,137.352 192.246,255.983 73.622,374.625 137.352,438.393 256.002,319.734 374.652,438.378 "></polygon>
+			</svg>
+		</div>
+	
+	
+</div>	</div>
+	<div class='asl_data_container' style="display:none !important;">
+		<div class="asl_init_data wpdreams_asl_data_ct" style="display:none !important;" id="asl_init_id_1" data-asl-id="1" data-asl-instance="1" data-settings="{&quot;homeurl&quot;:&quot;https:\/\/help.openbee.com\/en\/&quot;,&quot;resultstype&quot;:&quot;vertical&quot;,&quot;resultsposition&quot;:&quot;hover&quot;,&quot;itemscount&quot;:4,&quot;charcount&quot;:3,&quot;highlight&quot;:false,&quot;highlightWholewords&quot;:true,&quot;singleHighlight&quot;:false,&quot;scrollToResults&quot;:{&quot;enabled&quot;:false,&quot;offset&quot;:0},&quot;resultareaclickable&quot;:1,&quot;autocomplete&quot;:{&quot;enabled&quot;:false,&quot;lang&quot;:&quot;en&quot;,&quot;trigger_charcount&quot;:0},&quot;mobile&quot;:{&quot;menu_selector&quot;:&quot;#menu-toggle&quot;},&quot;trigger&quot;:{&quot;click&quot;:&quot;results_page&quot;,&quot;click_location&quot;:&quot;same&quot;,&quot;update_href&quot;:false,&quot;return&quot;:&quot;results_page&quot;,&quot;return_location&quot;:&quot;same&quot;,&quot;facet&quot;:true,&quot;type&quot;:true,&quot;redirect_url&quot;:&quot;?s={phrase}&quot;,&quot;delay&quot;:300},&quot;animations&quot;:{&quot;pc&quot;:{&quot;settings&quot;:{&quot;anim&quot;:&quot;fadedrop&quot;,&quot;dur&quot;:300},&quot;results&quot;:{&quot;anim&quot;:&quot;fadedrop&quot;,&quot;dur&quot;:300},&quot;items&quot;:&quot;voidanim&quot;},&quot;mob&quot;:{&quot;settings&quot;:{&quot;anim&quot;:&quot;fadedrop&quot;,&quot;dur&quot;:300},&quot;results&quot;:{&quot;anim&quot;:&quot;fadedrop&quot;,&quot;dur&quot;:300},&quot;items&quot;:&quot;voidanim&quot;}},&quot;autop&quot;:{&quot;state&quot;:true,&quot;phrase&quot;:&quot;&quot;,&quot;count&quot;:&quot;1&quot;},&quot;resPage&quot;:{&quot;useAjax&quot;:false,&quot;selector&quot;:&quot;#main&quot;,&quot;trigger_type&quot;:true,&quot;trigger_facet&quot;:true,&quot;trigger_magnifier&quot;:false,&quot;trigger_return&quot;:false},&quot;resultsSnapTo&quot;:&quot;left&quot;,&quot;results&quot;:{&quot;width&quot;:&quot;auto&quot;,&quot;width_tablet&quot;:&quot;auto&quot;,&quot;width_phone&quot;:&quot;auto&quot;},&quot;settingsimagepos&quot;:&quot;right&quot;,&quot;closeOnDocClick&quot;:true,&quot;overridewpdefault&quot;:false,&quot;override_method&quot;:&quot;get&quot;}"></div>
+	<div id="asl_hidden_data">
+		<svg style="position:absolute" height="0" width="0">
+			<filter id="aslblur">
+				<fegaussianblur in="SourceGraphic" stddeviation="4"></fegaussianblur>
+			</filter>
+		</svg>
+		<svg style="position:absolute" height="0" width="0">
+			<filter id="no_aslblur"></filter>
+		</svg>
+	</div>
+	</div>
+
+	<div id='ajaxsearchliteres1' class='vertical wpdreams_asl_results asl_w asl_r asl_r_1 asl_r_1_1'>
+
+	
+	<div class="results">
+
+		
+		<div class="resdrg">
+		</div>
+
+		
+	</div>
+
+	
+	
+</div>
+
+	<div id='__original__ajaxsearchlitesettings1' data-id="1" class="searchsettings wpdreams_asl_settings asl_w asl_s asl_s_1">
+		<form name='options' aria-label="Search settings form" autocomplete='off'>
+
+	
+	
+	<input type="hidden" name="filters_changed" style="display:none;" value="0">
+	<input type="hidden" name="filters_initial" style="display:none;" value="1">
+
+	<div class="asl_option_inner hiddend">
+		<input type='hidden' name='qtranslate_lang' id='qtranslate_lang' value='0'>
+	</div>
+
+			<div class="asl_option_inner hiddend">
+			<input type='hidden' name='wpml_lang' value='en'>
+		</div>
+	
+	
+	<fieldset class="asl_sett_scroll">
+		<legend style="display: none;">Generic selectors</legend>
+		<div class="asl_option hiddend" tabindex="0">
+			<div class="asl_option_inner">
+				<input type="checkbox" value="exact" aria-label="Exact matches only" name="asl_gen[]">
+				<div class="asl_option_checkbox"></div>
+			</div>
+			<div class="asl_option_label">
+				Exact matches only			</div>
+		</div>
+		<div class="asl_option" tabindex="0">
+			<div class="asl_option_inner">
+				<input type="checkbox" value="title" aria-label="Search in title" name="asl_gen[]" checked="checked">
+				<div class="asl_option_checkbox"></div>
+			</div>
+			<div class="asl_option_label">
+				Search in title			</div>
+		</div>
+		<div class="asl_option" tabindex="0">
+			<div class="asl_option_inner">
+				<input type="checkbox" value="content" aria-label="Search in content" name="asl_gen[]" checked="checked">
+				<div class="asl_option_checkbox"></div>
+			</div>
+			<div class="asl_option_label">
+				Search in content			</div>
+		</div>
+		<div class="asl_option_inner hiddend">
+			<input type="checkbox" value="excerpt" aria-label="Search in excerpt" name="asl_gen[]" checked="checked">
+			<div class="asl_option_checkbox"></div>
+		</div>
+	</fieldset>
+	<fieldset class="asl_sett_scroll">
+		<legend style="display: none;">Post Type Selectors</legend>
+					<div class="asl_option" tabindex="0">
+				<div class="asl_option_inner">
+					<input type="checkbox" value="page" aria-label="Pages" name="customset[]" checked="checked">
+					<div class="asl_option_checkbox"></div>
+				</div>
+				<div class="asl_option_label">
+					Pages				</div>
+			</div>
+				</fieldset>
+	
+		<fieldset>
+							<legend>Filter by Pages</legend>
+						<div class='categoryfilter asl_sett_scroll'>
+				
+			</div>
+		</fieldset>
+		</form>
+	</div>
+</div>
+</div><div id="advanced_sidebar_menu-2" class="widget advanced-sidebar-menu advanced-sidebar-page box"><h4 class="title is-size-4"></h4><!-- advanced-sidebar-menu/core-template --><ul class="parent-sidebar-menu" data-level="0"><li class="page_item page-item-652 current_page_ancestor menu-item has_children current-menu-ancestor"><a href="../../../index.htm">Open Bee™ API documentation</a><ul class="child-sidebar-menu" data-level="1"><li class="page_item page-item-770 menu-item"><a href="../../../getting-started-with-the-apis/index.htm">Getting started with the APIs</a></li>
+<li class="page_item page-item-773 menu-item"><a href="../../../errors-management/index.htm">Errors management</a></li>
+<li class="page_item page-item-776 menu-item"><a href="../../../authentication/index.htm">Authentication</a></li>
+<li class="page_item page-item-779 menu-item has_children"><a href="../../../use-cases/index.htm">Use cases</a></li>
+<li class="page_item page-item-821 current_page_ancestor menu-item has_children current-menu-ancestor"><a href="../../index.htm">API ressources</a><ul class="grandchild-sidebar-menu level-0 children" data-level="2"><li class="page_item page-item-824 menu-item"><a href="../../pagination/index.htm">Pagination</a></li>
+<li class="page_item page-item-818 current_page_ancestor current_page_parent menu-item has_children current-menu-parent current-menu-ancestor"><a href="../index.htm">REST v2</a><ul class="grandchild-sidebar-menu level-1 children" data-level="3"><li class="page_item page-item-886 menu-item"><a href="../common-schemas/index.htm">Common schemas</a></li>
+<li class="page_item page-item-904 menu-item"><a href="../bulk-operations/index.htm">Bulk operations</a></li>
+<li class="page_item page-item-910 menu-item"><a href="../comments/index.htm">Comments</a></li>
+<li class="page_item page-item-901 menu-item"><a href="../documents/index.htm">Documents</a></li>
+<li class="page_item page-item-907 menu-item"><a href="../document-collections/index.htm">Favorites / Filing to queue</a></li>
+<li class="page_item page-item-898 menu-item"><a href="../folders/index.htm">Folders</a></li>
+<li class="page_item page-item-913 menu-item"><a href="../notifications/index.htm">Notifications</a></li>
+<li class="page_item page-item-919 menu-item"><a href="../reminders/index.htm">Reminders</a></li>
+<li class="page_item page-item-1836 menu-item"><a href="../document-collections-2/index.htm">Search (deprecated)</a></li>
+<li class="page_item page-item-883 menu-item"><a href="../sso/index.htm">SSO (deprecated)</a></li>
+<li class="page_item page-item-889 menu-item"><a href="../version/index.htm">Version</a></li>
+<li class="page_item page-item-892 menu-item"><a href="../filing-categories-metadata-lists/index.htm">Filing categories / metadata / lists (deprecated)</a></li>
+<li class="page_item page-item-922 menu-item"><a href="../groups-and-users/index.htm">Groups and Users (deprecated)</a></li>
+<li class="page_item page-item-916 current_page_item menu-item current-menu-item"><a href="index.htm" aria-current="page">Workflow tasks (deprecated)</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="page_item page-item-25471 menu-item"><a href="../../../support/index-1.htm">Support</a></li>
+</ul><!-- End .child-sidebar-menu --></li></ul><!-- End .parent-sidebar-menu --></div><div id="block-27" class="widget widget_block box"><p>&nbsp;</p>
+</div><div id="block-24" class="widget widget_block box"><p><a href="https://help.openbee.com/en/#allproducts" id="allproducts"><b>More Open Bee ™ products -></b></a></p>
+</div></aside>
+	
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+    <footer class="footer is-paddingless">
+		        <div class="has-background-grey-darker py-0 px-4">
+            <div class="container is-size-7 has-text-white">
+                <div class="columns">
+					                    <div class="column has-text-weight-semibold has-text-centered">
+						© Copyright OpenBee 2024                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+		<script>
+			const DEBUG = window.HTGA4 && window.HTGA4.debug;
+			
+			window.htga4_update_consent = function(consent) {
+				gtag('consent', 'update', {
+					'ad_storage': consent === 'yes' ? 'granted' : 'denied',
+					'analytics_storage': consent === 'yes' ? 'granted' : 'denied',
+					'ad_user_data': consent === 'yes' ? 'granted' : 'denied',
+					'ad_personalization': consent === 'yes' ? 'granted' : 'denied'
+				});
+				
+				// Dispatch custom event for consent changes
+				if (consent === 'yes') {
+					window.dispatchEvent(new CustomEvent('htga4_consent_granted'));
+				}
+			};
+
+			// Helper function to get cookie value
+			function getCookie(name) {
+				const value = `; ${document.cookie}`;
+				const parts = value.split(`; ${name}=`);
+				if (parts.length === 2) return parts.pop().split(';').shift();
+				return null;
+			}
+
+			function log(...args) {
+				if (DEBUG) console.log(...args);
+			}
+
+			function initConsentFlow() {
+				log("Starting consent flow");
+
+				// Check if HTGA4 config is available
+				if (typeof window.HTGA4 === 'undefined') {
+					log("HTGA4 config not available");
+					return;
+				}
+
+				// If user should get automatic consent (notice disabled or non-EU user with EU-only setting)
+				if (window.HTGA4.should_auto_consent) {
+					log("Auto consent granted → always track");
+					if (typeof window.htga4_update_consent === 'function') {
+						window.htga4_update_consent('yes');
+					}
+					return;
+				}
+
+				// Check if user has already given consent
+				const storedConsent = getCookie(window.HTGA4.cookie_notice_cookie_key);
+				if (storedConsent === 'yes' || storedConsent === 'no') {
+					log("Using stored consent:", storedConsent);
+					if (typeof window.htga4_update_consent === 'function') {
+						window.htga4_update_consent(storedConsent);
+					}
+				} else {
+					log("No stored consent found");
+					// Cookie notice will handle showing the consent request
+					// PHP side determines if notice should be shown based on region/settings
+				}
+			}
+
+			initConsentFlow();
+		</script>
+		<script type="text/javascript" src="../../../../../wp-includes/js/hoverintent-js.min.js?ver=2.2.1" id="hoverintent-js-js"></script>
+<script type="text/javascript" src="../../../../../wp-includes/js/admin-bar.min.js?ver=6.9.4" id="admin-bar-js"></script>
+<script type="text/javascript" src="../../../../../wp-content/plugins/accordion-blocks/js/accordion-blocks.min-1.js?ver=1.5.0" id="pb-accordion-blocks-frontend-script-js"></script>
+<script type="text/javascript" id="iknow-extra-js-extra">
+/* <![CDATA[ */
+var iknow_ajax = {"url":"https://help.openbee.com/wp-admin/admin-ajax.php","nonce":"b82bcaef60"};
+//# sourceURL=iknow-extra-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" src="../../../../../wp-content/plugins/iknow-extra/assets/script.min-1.js?ver=1.0" id="iknow-extra-js"></script>
+<script type="text/javascript" id="toc-front-js-extra">
+/* <![CDATA[ */
+var tocplus = {"smooth_scroll":"1"};
+//# sourceURL=toc-front-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" src="../../../../../wp-content/plugins/table-of-contents-plus/front.min-1.js?ver=2411.1" id="toc-front-js"></script>
+<script type="text/javascript" id="wpld-js-js-extra">
+/* <![CDATA[ */
+var wpld_ajax = {"ajax_url":"https://help.openbee.com/wp-admin/admin-ajax.php"};
+//# sourceURL=wpld-js-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" src="../../../../../wp-content/plugins/wp-engagement-like/assets/js/like-dislike-1.js" id="wpld-js-js"></script>
+<script type="text/javascript" src="../../../../../wp-content/themes/iknow/assets/js/script.min-1.js?ver=1.2.7" id="iknow-js"></script>
+<script type="text/javascript" id="wd-asl-ajaxsearchlite-js-before">
+/* <![CDATA[ */
+window.ASL = typeof window.ASL !== 'undefined' ? window.ASL : {}; window.ASL.wp_rocket_exception = "DOMContentLoaded"; window.ASL.ajaxurl = "https:\/\/help.openbee.com\/wp-admin\/admin-ajax.php"; window.ASL.backend_ajaxurl = "https:\/\/help.openbee.com\/wp-admin\/admin-ajax.php"; window.ASL.asl_url = "https:\/\/help.openbee.com\/wp-content\/plugins\/ajax-search-lite\/"; window.ASL.detect_ajax = 1; window.ASL.media_query = 4780; window.ASL.version = 4780; window.ASL.pageHTML = ""; window.ASL.additional_scripts = []; window.ASL.script_async_load = false; window.ASL.init_only_in_viewport = true; window.ASL.font_url = "https:\/\/help.openbee.com\/wp-content\/plugins\/ajax-search-lite\/css\/fonts\/icons2.woff2"; window.ASL.highlight = {"enabled":false,"data":[]}; window.ASL.analytics = {"method":0,"tracking_id":"","string":"?ajax_search={asl_term}","event":{"focus":{"active":true,"action":"focus","category":"ASL","label":"Input focus","value":"1"},"search_start":{"active":false,"action":"search_start","category":"ASL","label":"Phrase: {phrase}","value":"1"},"search_end":{"active":true,"action":"search_end","category":"ASL","label":"{phrase} | {results_count}","value":"1"},"magnifier":{"active":true,"action":"magnifier","category":"ASL","label":"Magnifier clicked","value":"1"},"return":{"active":true,"action":"return","category":"ASL","label":"Return button pressed","value":"1"},"facet_change":{"active":false,"action":"facet_change","category":"ASL","label":"{option_label} | {option_value}","value":"1"},"result_click":{"active":true,"action":"result_click","category":"ASL","label":"{result_title} | {result_url}","value":"1"}}};
+window.ASL_INSTANCES = [];window.ASL_INSTANCES[1] = {"homeurl":"https:\/\/help.openbee.com\/en\/","resultstype":"vertical","resultsposition":"hover","itemscount":4,"charcount":3,"highlight":false,"highlightWholewords":true,"singleHighlight":false,"scrollToResults":{"enabled":false,"offset":0},"resultareaclickable":1,"autocomplete":{"enabled":false,"lang":"en","trigger_charcount":0},"mobile":{"menu_selector":"#menu-toggle"},"trigger":{"click":"results_page","click_location":"same","update_href":false,"return":"results_page","return_location":"same","facet":true,"type":true,"redirect_url":"?s={phrase}","delay":300},"animations":{"pc":{"settings":{"anim":"fadedrop","dur":300},"results":{"anim":"fadedrop","dur":300},"items":"voidanim"},"mob":{"settings":{"anim":"fadedrop","dur":300},"results":{"anim":"fadedrop","dur":300},"items":"voidanim"}},"autop":{"state":true,"phrase":"","count":"1"},"resPage":{"useAjax":false,"selector":"#main","trigger_type":true,"trigger_facet":true,"trigger_magnifier":false,"trigger_return":false},"resultsSnapTo":"left","results":{"width":"auto","width_tablet":"auto","width_phone":"auto"},"settingsimagepos":"right","closeOnDocClick":true,"overridewpdefault":false,"override_method":"get"};
+//# sourceURL=wd-asl-ajaxsearchlite-js-before
+/* ]]> */
+</script>
+<script type="text/javascript" src="../../../../../wp-content/plugins/ajax-search-lite/js/min/plugin/merged/asl.min-1.js?ver=4780" id="wd-asl-ajaxsearchlite-js"></script>
+<script type="text/javascript" id="wp_slimstat-js-extra">
+/* <![CDATA[ */
+var SlimStatParams = {"transport":"ajax","ajaxurl_rest":"https://help.openbee.com/en/wp-json/slimstat/v1/hit","ajaxurl_ajax":"https://help.openbee.com/wp-admin/admin-ajax.php","ajaxurl_adblock":"https://help.openbee.com/en/request/b39b7b151e1e84fd1ddea3c6fcb57b83/","ajaxurl":"https://help.openbee.com/wp-admin/admin-ajax.php","baseurl":"/en/","dnt":"noslimstat,ab-item","id":"3707084.e502792ea75afbc4625b5b780109f564","wp_rest_nonce":"8b52ea63fb"};
+//# sourceURL=wp_slimstat-js-extra
+/* ]]> */
+</script>
+<script defer="" type="text/javascript" src="../../../../../wp/wp-slimstat/tags/5.3.3/wp-slimstat.min-1.js" id="wp_slimstat-js"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://help.openbee.com/wp-includes/js/wp-emoji-release.min.js?ver=6.9.4"}}
+</script>
+<script type="module">
+/* <![CDATA[ */
+/*! This file is auto-generated */
+const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
+//# sourceURL=https://help.openbee.com/wp-includes/js/wp-emoji-loader.min.js
+/* ]]> */
+</script>
+</body>
+</html>
